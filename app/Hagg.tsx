@@ -1,10 +1,3 @@
-// function Hagg(props) {
-//   return (
-//     <div>
-//       <h1>hello {props.name} kak dela? {props.dela}</h1>
-//     </div>
-//   );
-// }
 export default function Hagg() {
   return (
     <div className="card">
